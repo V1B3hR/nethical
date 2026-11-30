@@ -102,7 +102,7 @@ jobs:
           fetch-depth: 0
       
       - name: TruffleHog OSS
-        uses: trufflesecurity/trufflehog@31d730383da3a2a71735410240ab9416f8f0eb54 # main
+        uses: trufflesecurity/trufflehog@23255461ddf3958c4d949d89925b03eaf263d838 # main
         with:
           path: ./
           base: ${{ github.event.repository.default_branch }}
