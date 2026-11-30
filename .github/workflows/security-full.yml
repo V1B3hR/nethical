@@ -287,7 +287,7 @@ jobs:
           output_file_path: checkov-results.sarif
 
       - name: Run KICS
-        uses: checkmarx/kics-github-action@4600d2f2e1dfb33fbf6e1dfd60a01fb18b202ba1 # master
+        uses: checkmarx/kics-github-action@4a16c2130b02104dc2624c133d5224080e7cc49b # master
         with:
           path: deploy/
           output_path: kics-results/
